@@ -1,5 +1,5 @@
-## Hi there 👋
-
+CtrlAltOink 🐷
+Less ham. More RAM.
 <!--
 **CtrlAltOink/CtrlAltOink** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
